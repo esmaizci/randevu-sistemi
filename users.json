@@ -1,0 +1,15 @@
+[{
+    "id": 1,
+    "username": "ahmet",
+    "date": "2025-12-12T14:30:00",
+    "department": "goz hastaliklari",
+    "cost": 300
+},
+{
+    "id": 2,
+    "username": "emine",
+    "date": "2025-12-13T12:30:00",
+    "department": "genel cerrahi",
+    "cost": 400 
+}
+]
